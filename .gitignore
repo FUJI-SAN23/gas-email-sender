@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Clasp / Google Apps Script
+# .clasp.json にはスクリプトIDが含まれるため、セキュリティやプロジェクトの独立性を保つために除外するのが一般的です。
+.clasp.json
+.clasp.json.swp
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
